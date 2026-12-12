@@ -48,7 +48,8 @@ python scripts/benchmark_sort.py
 │   ├── evaluate-mission.py      # 미션 5-2 전 항목(12/12) 자동 채점 스크립트
 │   └── benchmark_sort.py        # [보너스 3] 정렬 알고리즘 성능 비교 단독 실행 스크립트
 ├── docs/
-│   ├── evaluation-script.md     # 퍼실리테이터 1:1 평가 발표 대본 및 Q&A
+│   ├── evaluation-script.md     # 퍼실리테이터 1:1 평가 발표 대본 및 라이브 시연 시나리오
+│   ├── evaluation-qa-guide.md   # 평가표 항목 1~4 (20문항) 쉬운 말하기 완벽 답변집
 │   └── samples/                 # DIFF 시연용 샘플 텍스트 파일 (v1.txt, v2.txt)
 └── README.md
 ```
