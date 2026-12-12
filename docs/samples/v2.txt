@@ -1,0 +1,6 @@
+def greet(name, enthusiastic=False):
+    message = f"Hello, {name}"
+    if enthusiastic:
+        message += "!"
+    print(message)
+    return message
